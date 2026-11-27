@@ -1141,4 +1141,701 @@ window.PRODUCTS=[
   "new": true,
   "image": "img/studio/si_intense.webp"
  }
+,
+ {
+  "slug": "mancera_roses_vanille",
+  "brand": "Mancera",
+  "name": "Roses Vanille",
+  "en": "Mancera Roses Vanille",
+  "ar": "مانسيرا روز فانيل",
+  "cats": [
+   "women",
+   "niche"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/mancera_roses_vanille.webp"
+ },
+ {
+  "slug": "miss_dior",
+  "brand": "Miss",
+  "name": "Dior Eau de Parfum",
+  "en": "Miss Dior Eau de Parfum",
+  "ar": "ميس ديور",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/miss_dior.webp"
+ },
+ {
+  "slug": "ysl_black_opium",
+  "brand": "Yves Saint Laurent",
+  "name": "YSL Black Opium EDP",
+  "en": "YSL Black Opium EDP",
+  "ar": "إيف سان لوران بلاك أوبيوم",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/ysl_black_opium.webp"
+ },
+ {
+  "slug": "elie_saab_le_parfum",
+  "brand": "Elie Saab",
+  "name": "Le Parfum",
+  "en": "Elie Saab Le Parfum",
+  "ar": "إيلي صعب لو بارفان",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/elie_saab_le_parfum.webp"
+ },
+ {
+  "slug": "versace_eros_pour_femme",
+  "brand": "Versace",
+  "name": "Eros Pour Femme",
+  "en": "Versace Eros Pour Femme",
+  "ar": "فرساتشي إيروس للنساء",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/versace_eros_pour_femme.webp"
+ },
+ {
+  "slug": "versace_crystal_noir",
+  "brand": "Versace",
+  "name": "Crystal Noir",
+  "en": "Versace Crystal Noir",
+  "ar": "فرساتشي كريستال نوار",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/versace_crystal_noir.webp"
+ },
+ {
+  "slug": "gucci_bamboo",
+  "brand": "Gucci",
+  "name": "Bamboo",
+  "en": "Gucci Bamboo",
+  "ar": "غوتشي بامبو",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/gucci_bamboo.webp"
+ },
+ {
+  "slug": "narciso_ambree",
+  "brand": "Narciso Rodriguez",
+  "name": "Narciso Ambree",
+  "en": "Narciso Rodriguez Narciso Ambree",
+  "ar": "نارسيسو أمبريه",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/narciso_ambree.webp"
+ },
+ {
+  "slug": "elie_saab_girl_of_now",
+  "brand": "Elie Saab",
+  "name": "Girl of Now",
+  "en": "Elie Saab Girl of Now",
+  "ar": "إيلي صعب غيرل أوف ناو",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/elie_saab_girl_of_now.webp"
+ },
+ {
+  "slug": "ck_euphoria",
+  "brand": "Calvin Klein",
+  "name": "Euphoria (Women)",
+  "en": "Calvin Klein Euphoria (Women)",
+  "ar": "كالفن كلاين يوفوريا نسائي",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/ck_euphoria.webp"
+ },
+ {
+  "slug": "mugler_alien",
+  "brand": "Mugler",
+  "name": "Alien EDP",
+  "en": "Mugler Alien EDP",
+  "ar": "موغلر إيليان",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/mugler_alien.webp"
+ },
+ {
+  "slug": "pdm_delina",
+  "brand": "Parfums de Marly",
+  "name": "Delina",
+  "en": "Parfums de Marly Delina",
+  "ar": "بارفان دو مارلي ديلينا",
+  "cats": [
+   "women",
+   "niche"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/pdm_delina.webp"
+ },
+ {
+  "slug": "my_burberry_edp",
+  "brand": "Burberry",
+  "name": "My Burberry EDP",
+  "en": "My Burberry EDP",
+  "ar": "ماي بربري",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/my_burberry_edp.webp"
+ },
+ {
+  "slug": "kayali_eden_apple",
+  "brand": "Kayali",
+  "name": "Eden Juicy Apple",
+  "en": "Kayali Eden Juicy Apple",
+  "ar": "كيالي إيدن جوسي آبل",
+  "cats": [
+   "women",
+   "niche"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/kayali_eden_apple.webp"
+ },
+ {
+  "slug": "ysl_libre_intense",
+  "brand": "Yves Saint Laurent",
+  "name": "YSL Libre Intense",
+  "en": "YSL Libre Intense",
+  "ar": "إيف سان لوران ليبر إنتنس",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/ysl_libre_intense.webp"
+ },
+ {
+  "slug": "tom_ford_lost_cherry",
+  "brand": "Tom Ford",
+  "name": "Lost Cherry",
+  "en": "Tom Ford Lost Cherry",
+  "ar": "توم فورد لوست تشيري",
+  "cats": [
+   "women",
+   "niche"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/tom_ford_lost_cherry.webp"
+ },
+ {
+  "slug": "chanel_chance_tendre",
+  "brand": "Chanel",
+  "name": "Chance Eau Tendre",
+  "en": "Chanel Chance Eau Tendre",
+  "ar": "شانيل شانس أو تاندر",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/chanel_chance_tendre.webp"
+ },
+ {
+  "slug": "dunhill_desire",
+  "brand": "Dunhill",
+  "name": "Desire Red",
+  "en": "Dunhill Desire Red",
+  "ar": "دانهيل ديزاير الأحمر",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/dunhill_desire.webp"
+ },
+ {
+  "slug": "bvlgari_man_extreme",
+  "brand": "Bvlgari",
+  "name": "Man Extreme",
+  "en": "Bvlgari Man Extreme",
+  "ar": "بولغاري مان إكستريم",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/bvlgari_man_extreme.webp"
+ },
+ {
+  "slug": "armani_swy",
+  "brand": "Armani",
+  "name": "Emporio Armani Stronger With You",
+  "en": "Emporio Armani Stronger With You",
+  "ar": "إمبوريو أرماني سترونغر وذ يو",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/armani_swy.webp"
+ },
+ {
+  "slug": "creed_smw",
+  "brand": "Creed",
+  "name": "Silver Mountain Water",
+  "en": "Creed Silver Mountain Water",
+  "ar": "كريد سيلفر ماونتن ووتر",
+  "cats": [
+   "men",
+   "niche"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/creed_smw.webp"
+ },
+ {
+  "slug": "lacoste_l1212",
+  "brand": "Lacoste",
+  "name": "L.12.12 Blanc",
+  "en": "Lacoste L.12.12 Blanc",
+  "ar": "لاكوست بلانك الأبيض",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/lacoste_l1212.webp"
+ },
+ {
+  "slug": "guerlain_lhomme_ideal",
+  "brand": "Guerlain",
+  "name": "L'Homme Ideal",
+  "en": "Guerlain L'Homme Ideal",
+  "ar": "غيرلان لوم إديال",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/guerlain_lhomme_ideal.webp"
+ },
+ {
+  "slug": "bvlgari_man_in_black",
+  "brand": "Bvlgari",
+  "name": "Man in Black",
+  "en": "Bvlgari Man in Black",
+  "ar": "بولغاري مان إن بلاك",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/bvlgari_man_in_black.webp"
+ },
+ {
+  "slug": "armani_swy_intensely",
+  "brand": "Stronger",
+  "name": "With You Intensely",
+  "en": "Stronger With You Intensely",
+  "ar": "سترونغر وذ يو إنتنسلي",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/armani_swy_intensely.webp"
+ },
+ {
+  "slug": "armani_code",
+  "brand": "Armani",
+  "name": "Giorgio Armani Code",
+  "en": "Giorgio Armani Code",
+  "ar": "أرماني كود",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/armani_code.webp"
+ },
+ {
+  "slug": "pr_black_xs",
+  "brand": "Paco Rabanne",
+  "name": "Black XS",
+  "en": "Paco Rabanne Black XS",
+  "ar": "باكو رابان بلاك إكس",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/pr_black_xs.webp"
+ },
+ {
+  "slug": "joop_homme",
+  "brand": "Joop!",
+  "name": "Homme",
+  "en": "Joop! Homme",
+  "ar": "يوب هوم",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/joop_homme.webp"
+ },
+ {
+  "slug": "versace_eros_parfum",
+  "brand": "Versace",
+  "name": "Eros Parfum",
+  "en": "Versace Eros Parfum",
+  "ar": "فرساتشي إيروس بارفان",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/versace_eros_parfum.webp"
+ },
+ {
+  "slug": "dior_homme_intense",
+  "brand": "Dior",
+  "name": "Homme Intense",
+  "en": "Dior Homme Intense",
+  "ar": "ديور هوم إنتنس",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/dior_homme_intense.webp"
+ },
+ {
+  "slug": "jpg_le_male",
+  "brand": "Jean Paul Gaultier",
+  "name": "JPG Le Male EDT",
+  "en": "JPG Le Male EDT",
+  "ar": "جان بول غوتييه لو مال",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/jpg_le_male.webp"
+ },
+ {
+  "slug": "jpg_ultra_male",
+  "brand": "Jean Paul Gaultier",
+  "name": "JPG Ultra Male",
+  "en": "JPG Ultra Male",
+  "ar": "جان بول غوتييه ألترا مال",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/jpg_ultra_male.webp"
+ },
+ {
+  "slug": "givenchy_gentleman",
+  "brand": "Givenchy",
+  "name": "Gentleman EDP",
+  "en": "Givenchy Gentleman EDP",
+  "ar": "جيفنشي جنتلمان",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/givenchy_gentleman.webp"
+ },
+ {
+  "slug": "bleu_de_chanel",
+  "brand": "Bleu",
+  "name": "de Chanel EDP",
+  "en": "Bleu de Chanel EDP",
+  "ar": "بلو دو شانيل",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/bleu_de_chanel.webp"
+ },
+ {
+  "slug": "acqua_di_gio",
+  "brand": "Armani",
+  "name": "Giorgio Armani Acqua di Gio",
+  "en": "Giorgio Armani Acqua di Gio",
+  "ar": "أرماني أكوا دي جيو",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/acqua_di_gio.webp"
+ },
+ {
+  "slug": "amouage_interlude",
+  "brand": "Amouage",
+  "name": "Interlude Man",
+  "en": "Amouage Interlude Man",
+  "ar": "أمواج إنترلود مان",
+  "cats": [
+   "men",
+   "niche"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/amouage_interlude.webp"
+ },
+ {
+  "slug": "amouage_epic",
+  "brand": "Amouage",
+  "name": "Epic Man",
+  "en": "Amouage Epic Man",
+  "ar": "أمواج إيبك مان",
+  "cats": [
+   "men",
+   "niche"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/amouage_epic.webp"
+ },
+ {
+  "slug": "ch_men",
+  "brand": "Carolina Herrera",
+  "name": "CH Men",
+  "en": "Carolina Herrera CH Men",
+  "ar": "كارولينا هيريرا سي إتش للرجال",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/ch_men.webp"
+ },
+ {
+  "slug": "pr_pure_xs",
+  "brand": "Paco Rabanne",
+  "name": "Pure XS",
+  "en": "Paco Rabanne Pure XS",
+  "ar": "باكو رابان بيور إكس",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/pr_pure_xs.webp"
+ },
+ {
+  "slug": "ysl_la_nuit",
+  "brand": "Yves Saint Laurent",
+  "name": "YSL La Nuit de L'Homme",
+  "en": "YSL La Nuit de L'Homme",
+  "ar": "إيف سان لوران لا نوي دو لوم",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/ysl_la_nuit.webp"
+ },
+ {
+  "slug": "dior_homme_sport",
+  "brand": "Dior",
+  "name": "Homme Sport",
+  "en": "Dior Homme Sport",
+  "ar": "ديور هوم سبورت",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/dior_homme_sport.webp"
+ },
+ {
+  "slug": "polo_red",
+  "brand": "Ralph Lauren",
+  "name": "Polo Red",
+  "en": "Ralph Lauren Polo Red",
+  "ar": "رالف لورين بولو ريد",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/polo_red.webp"
+ },
+ {
+  "slug": "creed_absolu_aventus",
+  "brand": "Creed",
+  "name": "Absolu Aventus",
+  "en": "Creed Absolu Aventus",
+  "ar": "كريد أبسولو افينتوس",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/creed_absolu_aventus.webp"
+ },
+ {
+  "slug": "armani_swy_absolutely",
+  "brand": "Emporio Armani",
+  "name": "Armani Stronger With You Absolutely",
+  "en": "Armani Stronger With You Absolutely",
+  "ar": "ارماني سترونجر ويز يو أبسولوتلي",
+  "cats": [
+   "men"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/armani_swy_absolutely.webp"
+ },
+ {
+  "slug": "ch_212_sexy",
+  "brand": "Carolina Herrera",
+  "name": "212 Sexy",
+  "en": "Carolina Herrera 212 Sexy",
+  "ar": "كارولينا هيريرا 212 سكسي",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/ch_212_sexy.webp"
+ },
+ {
+  "slug": "ch_good_girl_blush",
+  "brand": "Carolina Herrera",
+  "name": "Good Girl Blush",
+  "en": "Carolina Herrera Good Girl Blush",
+  "ar": "كارولينا هيريرا جود جيرل بلاش",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/ch_good_girl_blush.webp"
+ },
+ {
+  "slug": "prada_candy",
+  "brand": "Prada",
+  "name": "Candy",
+  "en": "Prada Candy",
+  "ar": "برادا كاندي",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/prada_candy.webp"
+ },
+ {
+  "slug": "gucci_flora_gorgeous_magnolia",
+  "brand": "Gucci",
+  "name": "Flora Gorgeous Magnolia",
+  "en": "Gucci Flora Gorgeous Magnolia",
+  "ar": "جوتشي فلورا جورجس ماجنوليا",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/gucci_flora_gorgeous_magnolia.webp"
+ },
+ {
+  "slug": "gucci_flora_gorgeous_jasmine",
+  "brand": "Gucci",
+  "name": "Flora Gorgeous Jasmine",
+  "en": "Gucci Flora Gorgeous Jasmine",
+  "ar": "جوتشي فلورا جورجس جاسمين",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/gucci_flora_gorgeous_jasmine.webp"
+ },
+ {
+  "slug": "pdm_delina_exclusif",
+  "brand": "Parfums de Marly",
+  "name": "Delina Exclusif",
+  "en": "Parfums de Marly Delina Exclusif",
+  "ar": "بارفان دي مارلي ديلينا اكسكلوسيف",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/pdm_delina_exclusif.webp"
+ },
+ {
+  "slug": "vs_bombshell_nights",
+  "brand": "Victoria's Secret",
+  "name": "Bombshell Nights",
+  "en": "Victoria's Secret Bombshell Nights",
+  "ar": "فيكتوريا سيكريت بومبشيل نايتس",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/vs_bombshell_nights.webp"
+ },
+ {
+  "slug": "narciso_for_her_edt",
+  "brand": "Narciso Rodriguez",
+  "name": "For Her EDT",
+  "en": "Narciso Rodriguez For Her EDT",
+  "ar": "نارسيسو رودريغز فور هير",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/narciso_for_her_edt.webp"
+ },
+ {
+  "slug": "kayali_utopia_vanilla_coco",
+  "brand": "Kayali",
+  "name": "KAYALI Utopia Vanilla Coco",
+  "en": "KAYALI Utopia Vanilla Coco",
+  "ar": "كايالي يوتوبيا فانيلا كوكو",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/kayali_utopia_vanilla_coco.webp"
+ }
 ];
