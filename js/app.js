@@ -33,7 +33,7 @@ function home(){
  '<section class="lil"><div class="wrap"><div class="kick">Why Farida</div><h2>'+T('ليه فريدة؟')+'</h2><div class="trust">'+trust+'</div></div></section>'+
  '<section><div class="wrap"><div class="kick">Compare</div><h2>'+T('إحنا vs غيرنا')+'</h2><div class="sub">'+T('ليه الأوريجينال ميني أحسن من التقليد.')+'</div><div class="cmp"><div class="ch"></div><div class="ch us">'+T('فريدة')+'</div><div class="ch">'+T('التقليد')+'</div>'+cmpRows+'</div></div></section>'+
  '<section><div class="wrap"><div class="kick">FAQ</div><h2>'+T('أسئلة شائعة')+'</h2>'+faq+'</div></section>'+brands}
-function filt(cat,q){return P.filter(function(p){return (cat=='all'||p.cats.indexOf(cat)>-1)&&(!q||(p.en+' '+p.ar).toLowerCase().indexOf(q.toLowerCase())>-1)})}
+function filt(cat,q){return P.filter(function(p){return !p.hidden&&(cat=='all'||p.cats.indexOf(cat)>-1)&&(!q||(p.en+' '+p.ar).toLowerCase().indexOf(q.toLowerCase())>-1)})}
 function shop(cat0){var cat=cat0||'all',n=12,q='';
  var ch=$('#chips');ch.innerHTML=C.CATS.map(function(c){return '<button class="chip'+(c[0]==cat?' on':'')+'" data-c="'+c[0]+'">'+catName(c[0])+'</button>'}).join('');
  function draw(){var l=filt(cat,q);$('#grid').innerHTML=l.slice(0,n).map(card).join('');$('#more').style.display=l.length>n?'':'none'}
