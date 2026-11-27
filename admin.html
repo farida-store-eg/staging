@@ -69,7 +69,7 @@ function login(){
   return crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(BLOB.i)},k,b64d(BLOB.c));
  }).then(function(pt){
   var t=new TextDecoder().decode(pt);
-  if(t.indexOf('github_pat_')!==0)throw'bad';
+  if(!/^gh[pousr]_/.test(t))throw'bad';
   TOK=t;document.getElementById('loginBox').style.display='none';document.getElementById('app').style.display='block';
   boot();
  }).catch(function(e){document.getElementById('pwerr').textContent='كلمة السر غلط'});
