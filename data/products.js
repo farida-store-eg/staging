@@ -390,61 +390,9 @@ window.PRODUCTS=[
   ],
   "best": false
  },
- {
-  "slug": "assaf_arrogate_pink",
-  "brand": "Assaf",
-  "name": "Arrogate Pink",
-  "en": "Assaf Arrogate Pink",
-  "ar": "عساف أروجيت بينك",
-  "cats": [
-   "women"
-  ],
-  "best": true,
-  "new": true,
-  "image": "img/new/assaf_arrogate_pink.jpg"
- },
- {
-  "slug": "abraq_spanish_tobacco",
-  "brand": "ABRAQ",
-  "name": "Spanish Tobacco",
-  "en": "ABRAQ Spanish Tobacco",
-  "ar": "ابراك سبانيش توباكو",
-  "cats": [
-   "men"
-  ],
-  "best": true,
-  "new": true,
-  "image": "img/new/abraq_spanish.jpg"
- },
- {
-  "slug": "abraq_dominican_tobacco",
-  "brand": "ABRAQ",
-  "name": "Dominican Tobacco",
-  "en": "ABRAQ Dominican Tobacco",
-  "ar": "ابراك دومينيكان توباكو",
-  "cats": [
-   "men"
-  ],
-  "best": false,
-  "new": true,
-  "image": "img/new/abraq_dominican.jpg"
- },
- {
-  "slug": "bm9_30ml",
-  "brand": "BM9",
-  "name": "BM9 30ml",
-  "en": "BM9 30ml",
-  "ar": "بي إم 9",
-  "cats": [
-   "men"
-  ],
-  "best": false,
-  "new": true,
-  "image": "img/new/bm9.jpg"
- },
- {
+     {
   "slug": "kayali_yum_mini",
-  "image": "img/new/kayali_yum.jpg",
+  "image": "img/studio/kayali_yum_mini.webp",
   "brand": "Kayali",
   "name": "Yum Mini",
   "en": "Kayali Yum Mini",

@@ -1,7 +1,5 @@
 window.I18N={
 "ar": {
-"وصل حديثًا من المورد": "وصل حديثًا من المورد",
-"ميني 30 مل من عساف وابراك وBM9 وكايالي، بصور حقيقية من شغل المورد.": "ميني 30 مل من عساف وابراك وBM9 وكايالي، بصور حقيقية من شغل المورد.",
 "برفانات أصلية بحجم ميني. اختار ريحتك وركّب باقتك.": "برفانات أصلية بحجم ميني. اختار ريحتك وركّب باقتك.",
 "حضورك <em>يسبقك</em>": "حضورك <em>يسبقك</em>",
 "ريحتك <em>المفضلة</em> بحجم ميني": "ريحتك <em>المفضلة</em> بحجم ميني",
@@ -121,8 +119,6 @@ window.I18N={
 "برفانات أصلية ميني 30 مل. الطلب عبر واتساب فقط.": "برفانات أصلية ميني 30 مل. الطلب عبر واتساب فقط."
 },
 "en": {
-"وصل حديثًا من المورد": "Just arrived from the supplier",
-"ميني 30 مل من عساف وابراك وBM9 وكايالي، بصور حقيقية من شغل المورد.": "30ml minis from Assaf, ABRAQ, BM9 and Kayali, with real supplier photos.",
 "شعارات العلامات التجارية ملك لأصحابها.": "The brand logos belong to their respective owners.",
 "برفانات أصلية بحجم ميني. اختار ريحتك وركّب باقتك.": "Original perfumes in mini size. Pick your scent and build your bundle.",
 "حضورك <em>يسبقك</em>": "Your presence <em>arrives first</em>",
@@ -243,8 +239,6 @@ window.I18N={
 "برفانات أصلية ميني 30 مل. الطلب عبر واتساب فقط.": "Original mini 30 ml perfumes. Orders via WhatsApp only."
 },
 "pt": {
-"وصل حديثًا من المورد": "Acabou de chegar do fornecedor",
-"ميني 30 مل من عساف وابراك وBM9 وكايالي، بصور حقيقية من شغل المورد.": "Minis de 30ml de Assaf, ABRAQ, BM9 e Kayali, com fotos reais do fornecedor.",
 "شعارات العلامات التجارية ملك لأصحابها.": "Os logotipos das marcas pertencem aos seus respectivos proprietários.",
 "برفانات أصلية بحجم ميني. اختار ريحتك وركّب باقتك.": "Perfumes originais em tamanho mini. Escolha seu aroma e monte seu kit.",
 "حضورك <em>يسبقك</em>": "Sua presença <em>chega primeiro</em>",
@@ -365,8 +359,6 @@ window.I18N={
 "برفانات أصلية ميني 30 مل. الطلب عبر واتساب فقط.": "Perfumes originais mini de 30 ml. Pedidos apenas pelo WhatsApp."
 },
 "es": {
-"وصل حديثًا من المورد": "Recién llegado del proveedor",
-"ميني 30 مل من عساف وابراك وBM9 وكايالي، بصور حقيقية من شغل المورد.": "Minis de 30 ml de Assaf, ABRAQ, BM9 y Kayali, con fotos reales del proveedor.",
 "شعارات العلامات التجارية ملك لأصحابها.": "Los logotipos de las marcas pertenecen a sus respectivos propietarios.",
 "برفانات أصلية بحجم ميني. اختار ريحتك وركّب باقتك.": "Perfumes originales en tamaño mini. Elige tu aroma y arma tu pack.",
 "حضورك <em>يسبقك</em>": "Tu presencia <em>llega primero</em>",
