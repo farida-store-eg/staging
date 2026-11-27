@@ -916,6 +916,19 @@ window.PRODUCTS=[
   "image": "img/studio/tf_bitter_peach.webp"
  },
  {
+  "slug": "vs_just_a_kiss",
+  "brand": "Victoria's Secret",
+  "name": "Just A Kiss",
+  "en": "Victoria's Secret Just A Kiss",
+  "ar": "فيكتوريا سيكريت جاست إيه كيس",
+  "cats": [
+   "women"
+  ],
+  "best": false,
+  "new": true,
+  "image": "img/studio/vs_just_a_kiss.webp"
+ },
+ {
   "slug": "vs_bombshell_oud",
   "brand": "Victoria's Secret",
   "name": "Bombshell Oud",
